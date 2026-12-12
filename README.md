@@ -1,1 +1,1 @@
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=weiztech&layout=compact)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=weiztech&hide=javascript,html,css,jupyter%20notebook&langs_count=9&exclude_repo=basic_flutter)](https://github.com/weiztech/github-readme-stats)
